@@ -1,0 +1,9 @@
+PAGINA WEB DE MARVEL WARS
+
+TRAILER: copia tu video en esta carpeta con el nombre  trailer.mp4
+MOD:     ya esta incluido (Marvel_wars_beta_v1_36.mcaddon). Si sacas otra version,
+         copialo aqui y cambia el nombre en index.html (boton "Descargar").
+FOTOS:   opcional, en la carpeta heroes: 1.png ... 8.png (en el orden de la pagina).
+
+PUBLICARLA: sube la carpeta completa a un hosting de paginas estaticas,
+por ejemplo Netlify Drop (arrastrar y soltar) o GitHub Pages.

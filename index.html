@@ -270,7 +270,7 @@ const main=tabs(pages.map(p=>p[1]),i=>{
   const id=pages[i][0];
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===id));
   reopen[id]?.();
-  if(id==="descarga"){if(!video.getAttribute("src")){video.preload="metadata";video.src="trailer.mp4";}}else video.pause();
+  if(id==="descarga"){if(!video.getAttribute("src")){video.preload="metadata";video.src="Trailer.mp4";}}else video.pause();
   history.replaceState(null,"","#"+id);
 });
 $("#menu").append(...main.bar.children);
